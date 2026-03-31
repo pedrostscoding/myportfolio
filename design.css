@@ -1,0 +1,318 @@
+@font-face {
+    font-family: 'hashiba';
+    /* nome que você escolhe */
+    src: url('./fontes/Hashiba.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'mono';
+    /* nome que você escolhe */
+    src: url('./fontes/Elronmonospace.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --red: rgb(185, 1, 1);
+    --red-darker: rgb(143, 1, 1);
+    --white: #ffffff;
+    --contrast-black: #0B0B0B;
+    --secondary-text-gray: #C4C4C4;
+    --gold-contrast: #b2a132;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+#inicio,
+#projetos,
+#sobre,
+#servicos {
+    scroll-margin-top: 200px;
+    /* altura aproximada do seu header */
+}
+
+body {
+    background-color: #ffffff;
+    background-image: repeating-linear-gradient(-45deg,
+            rgb(0, 0, 0, 0.05),
+            rgb(0, 0, 0, 0.05) 1px,
+            transparent 1px,
+            transparent 8px);
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(img/1549949228_2019-02-12_042824.webp);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+
+header {
+    background: linear-gradient(to bottom, rgb(185, 1, 1), rgb(98, 1, 1)), repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.05),
+            rgba(255, 255, 255, 0.05) 2px,
+            transparent 2px,
+            transparent 6px);
+    background-blend-mode: overlay;
+    display: flex;
+    padding: 12px;
+    gap: 45px;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+}
+
+header a {
+    position: relative;
+    background: linear-gradient(90deg, #e6e5e5, #d1cbcb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-decoration: none;
+    font-size: 26px;
+    font-family: 'hashiba';
+    transition: color 0.3s ease;
+    transform: scale(1.05);
+    transition: 0.2s ease;
+}
+
+header a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background-color: var(--contrast-black);
+    transition: width 0.3s ease;
+}
+
+header a:hover::after {
+    width: 100%;
+}
+
+header a:hover {
+    color: rgb(220, 220, 220);
+}
+
+.icon {
+    height: 17px;
+}
+
+.foto-perfil {
+    height: 250px;
+    max-width: 100%;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    margin-right: 60px;
+    background: linear-gradient(to bottom, var(--red), rgb(57, 1, 1));
+    box-shadow: 0px 2px 21px 11px rgba(0, 0, 0, 0.43);
+    animation: flutuar 5s ease-in-out infinite;
+}
+
+.inicio {
+    background: linear-gradient(to left, var(--red), var(--red-darker));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 150px;
+    margin: 150px auto;
+    /* centraliza horizontalmente */
+    padding: 20px;
+    /* espaço interno */
+    width: 650px;
+    /* ajuste como quiser */
+    height: 370px;
+    border-radius: 12px;
+    /* cantos arredondados ficam bonitos */
+    font-family: sans-serif;
+    font-weight: 50;
+    font-size: 18px;
+    box-shadow: 0px 2px 21px 11px rgba(0, 0, 0, 0.43);
+}
+
+
+.apr-name {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 380;
+
+}
+
+
+.tit-name {
+    background: linear-gradient(90deg, #e6e5e5, #d1cbcb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 850;
+    margin-top: -11px;
+}
+
+.destaque {
+    background: linear-gradient(to right, rgb(230, 186, 11), rgb(249, 217, 35));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.desc {
+    font-family: monospace;
+    font-weight: 700;
+    font-size: 17px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(to right, rgb(253, 253, 253), rgb(236, 236, 236));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'mono';
+
+}
+
+.tecnologias h2 {
+    font-size: 28px;
+    font-weight: light;
+    margin-bottom: 25px;
+    /* espaço entre título e ícones */
+}
+
+.tecnologias {
+    background: linear-gradient(to bottom, var(--red), rgb(57, 1, 1));
+    color: white;
+    padding: 25px;
+    margin: 150px auto;
+    max-width: 650px;
+    width: 90%;
+    border-radius: 12px;
+    box-shadow: 0px 2px 21px 11px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    /* centraliza título e ícones */
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.skills {
+    display: flex;
+    gap: 70px;
+    justify-content: center;
+}
+
+.skills figcaption {
+    margin-top: 10px;
+}
+
+div.tecnologias img {
+    height: 90px;
+    width: 90px;
+}
+
+.tecnologias img:hover {
+    transform: translateY(-5px);
+    transition: 0.2s ease;
+}
+
+@keyframes flutuar {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.sobre-mim {
+    display: flex;
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.6));
+    color: white;
+    padding-bottom: 80px;
+    box-shadow: 0px 2px 21px 11px rgba(0, 0, 0, 0.43);
+}
+
+.sobre-mim p {
+    margin-top: 90px;
+    font-size: 20px;
+    margin-bottom: -40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.sobre-mim img {
+    width: 600px;
+    height: 400px;
+
+}
+
+strong {
+    color: rgba(188, 0, 0, 0.907);
+}
+
+#servicos {
+    padding: 60px 20px;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.8));
+    color: #fff;
+    text-align: center;
+    margin-top: 400px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#servicos h2 {
+    margin-bottom: 15px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bolder;
+    font-size: 40px;
+}
+
+.servicos-container {
+    max-width: 1700px;
+    margin: 50px auto;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-radius: 12px;
+}
+
+.servicos-card {
+    background: var(--contrast-black);
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 0;
+    max-width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.servicos-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.servicos-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.servicos-card h3 {
+    padding: 15px;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #ff4b4b;
+}
+
+.servicos-card p {
+    padding: 20px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #ddd;
+}
